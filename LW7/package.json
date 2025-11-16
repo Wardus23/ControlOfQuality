@@ -1,0 +1,20 @@
+{
+  "name": "currency-mock-lab",
+  "version": "1.0.0",
+  "description": "Laboratory work #7 - Currency rates mock with Mountebank",
+  "main": "index.js",
+  "scripts": {
+    "start": "node mb-start.js",
+    "setup": "node create-imposter.js",
+    "client": "node currency-client.js",
+    "test": "node test-currency-api.js",
+    "demo": "npm run setup && node currency-client.js"
+  },
+  "dependencies": {
+    "mountebank": "^2.8.1",
+    "axios": "^1.6.0"
+  },
+  "keywords": ["mock", "mountebank", "currency", "api", "testing"],
+  "author": "Student",
+  "license": "MIT"
+}

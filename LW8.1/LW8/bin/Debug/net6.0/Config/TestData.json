@@ -1,0 +1,100 @@
+{
+  "BaseUrl": "http://shop2.qatl.ru",
+  "TestProducts": [
+    {
+      "id": 0,
+      "category_id": 1,
+      "title": "Test Product 1",
+      "alias": "test-product-1",
+      "content": "Test content for product 1",
+      "price": 1000.00,
+      "old_price": 1200.00,
+      "status": 1,
+      "keywords": "test,product,1",
+      "description": "Test description for product 1",
+      "hit": 1
+    },
+    {
+      "id": 0,
+      "category_id": 5,
+      "title": "Test Product 2",
+      "alias": "test-product-2",
+      "content": "Test content for product 2",
+      "price": 2000.00,
+      "old_price": 2500.00,
+      "status": 0,
+      "keywords": "test,product,2",
+      "description": "Test description for product 2",
+      "hit": 0
+    },
+    {
+      "id": 0,
+      "category_id": 10,
+      "title": "Тестовый товар 3",
+      "alias": "testovyy-tovar-3",
+      "content": "Содержание тестового товара 3",
+      "price": 1500.50,
+      "old_price": 1800.75,
+      "status": 1,
+      "keywords": "тест,товар,3",
+      "description": "Описание тестового товара 3",
+      "hit": 1
+    }
+  ],
+  "InvalidProducts": [
+    {
+      "id": 0,
+      "category_id": 0,
+      "title": "",
+      "alias": "",
+      "content": "",
+      "price": -100.99,
+      "old_price": -200.50,
+      "status": 2,
+      "keywords": "",
+      "description": "",
+      "hit": 2
+    },
+    {
+      "id": 0,
+      "category_id": 20,
+      "title": "Invalid Product",
+      "alias": "invalid-product",
+      "content": "Content",
+      "price": 100.00,
+      "old_price": 50.00,
+      "status": 1,
+      "keywords": "test",
+      "description": "Test",
+      "hit": 1
+    }
+  ],
+  "EdgeCaseProducts": [
+    {
+      "id": 0,
+      "category_id": 1,
+      "title": "Zero Price Product",
+      "alias": "zero-price-product",
+      "content": "Product with zero price",
+      "price": 0.00,
+      "old_price": 100.00,
+      "status": 1,
+      "keywords": "zero,price",
+      "description": "Product with zero price",
+      "hit": 1
+    },
+    {
+      "id": 0,
+      "category_id": 2,
+      "title": "Negative Price Product",
+      "alias": "negative-price-product",
+      "content": "Product with negative price",
+      "price": -50.99,
+      "old_price": 100.00,
+      "status": 1,
+      "keywords": "negative,price",
+      "description": "Product with negative price",
+      "hit": 1
+    }
+  ]
+}
